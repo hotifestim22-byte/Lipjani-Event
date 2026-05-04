@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lipjani Event | Dyqan Profesional Karrigash</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/nav/nav.css">
+    <link rel="stylesheet" href="/js/script.js">
+</head>
+
+<body>
+    <header>
+        <h1>Lipjani Event</h1>
+        <nav> <a href="index.html">Ballina</a> 
+            <a href="produktet.html">Produktet</a> 
+            <a href="rreth.html">Rreth Nesh</a>
+    </header> <img src="/1000007457.jpg" alt=""
+        style="width:70%; height:60vh; object-fit:cover; display:block; margin: auto;">
+    <section id="produkte" class="section">
+        <h2>Produktet Kryesore</h2>
+        <div class="products">
+            <div class="card"> <img src="/1000007464.jpg">
+                <div class="card-content">
+                    <h3>Karrige dhe Tavolina Moderne</h3>
+                    <p class="price">€39</p> <button onclick="buyProduct('Karrige dhe Tavolina Moderne')">Bli
+                        Tani</button>
+                </div>
+            </div>
+            <div class="card"> <img src="/1000007461.jpg">
+                <div class="card-content">
+                    <h3>Karrige dhe Tavolina Moderne</h3>
+                    <p class="price">€39</p> <button onclick="buyProduct('Karrige dhe Tavolina Moderne')">Bli
+                        Tani</button>
+                </div>
+            </div>
+            <div class="card"> <img src="/1000007455.jpg">
+                <div class="card-content">
+                    <h3>Karrige dhe Tavolina Moderne</h3>
+                    <p class="price">€39</p> <button onclick="buyProduct('Karrige dhe Tavolina Moderne')">Bli
+                        Tani</button>
+                </div>
+            </div>
+        </div>
+        <div style="display:flex; justify-content:center; margin-top:30px;">
+            <button onclick="viewMoreProducts()">
+                <a href="produktet.html"> Shiko më shumë produkte</a>
+            </button>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Kontakt</h2>
+        <div class="about">
+           <form onsubmit="submitForm(event)">
+    <input type="email" id="email" placeholder="Email" required
+        style="width:100%;padding:10px;margin:10px 0;border-radius:8px;border:1px solid #ccc;">
+
+    <input type="password" id="password" placeholder="Password" required
+        style="width:100%;padding:10px;margin:10px 0;border-radius:8px;border:1px solid #ccc;">
+
+    <input type="tel" id="phone" placeholder="Numri i telefonit" required
+        style="width:100%;padding:10px;margin:10px 0;border-radius:8px;border:1px solid #ccc;">
+
+    <button type="submit">Dergo</button>
+</form>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 ChairStore. Të gjitha të drejtat e rezervuara.</p>
+    </footer>
+    <script> function buyProduct(productName) { alert("Ju zgjodhët: " + productName); } </script>
+</body>
+
+</html>
